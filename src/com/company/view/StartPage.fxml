@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="437.0" prefWidth="627.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.StartPageController">
+   <children>
+      <Label layoutX="220.0" layoutY="4.0" prefHeight="36.0" prefWidth="153.0" text="    Welcome..." textAlignment="CENTER" textFill="#3150cd" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="MV Boli" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="192.0" layoutY="47.0" prefHeight="43.0" prefWidth="233.0" text="...to the toolbox..." textFill="#3150cd">
+         <font>
+            <Font name="MV Boli" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="341.0" layoutY="193.0" text="6)Stop watch" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="28.0" layoutY="313.0" prefHeight="36.0" prefWidth="136.0" text="4)Note pade" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="338.0" layoutY="325.0" prefHeight="36.0" prefWidth="127.0" text="8)phonebook" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="28.0" layoutY="259.0" text="3)Zip/Unzip" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="342.0" layoutY="140.0" text="5)Media Player" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="205.0" layoutY="383.0" text="9)Shut down" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="336.0" layoutY="259.0" text="7)Base conversion" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="13.0" layoutY="141.0" text="1)Date conversion" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="32.0" layoutY="193.0" text="2)calculator" textFill="#0a99ff">
+         <font>
+            <Font name="MV Boli" size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="BTNhistory" layoutX="193.0" layoutY="150.0" mnemonicParsing="false" onAction="#history" prefHeight="25.0" prefWidth="23.0" text="1" />
+      <Button fx:id="calculatorBTN" layoutX="194.0" layoutY="198.0" mnemonicParsing="false" onAction="#calculator" text="2" />
+      <Button fx:id="BTNzipunzip" layoutX="194.0" layoutY="264.0" mnemonicParsing="false" onAction="#zip" text="3" />
+      <Button fx:id="BTNnotepade" layoutX="194.0" layoutY="317.0" mnemonicParsing="false" onAction="#notepad" text="4" />
+      <Button fx:id="BTNshutdown" layoutX="338.0" layoutY="388.0" mnemonicParsing="false" onAction="#shutdown" prefHeight="19.0" prefWidth="23.0" text="9" />
+      <Button fx:id="BTNbaceculautor" layoutX="569.0" layoutY="264.0" mnemonicParsing="false" onAction="#Basecalculator" prefHeight="25.0" prefWidth="23.0" text="7" />
+      <Button fx:id="BTNstopwatch" layoutX="569.0" layoutY="204.0" mnemonicParsing="false" onAction="#stopwatch" text="6" />
+      <Button fx:id="BTNmedia" layoutX="569.0" layoutY="150.0" mnemonicParsing="false" onAction="#media" text="5" />
+      <Button fx:id="BTNphonebook" layoutX="569.0" layoutY="330.0" mnemonicParsing="false" onAction="#phonebook" text="8" />
+      <ImageView fitHeight="139.0" fitWidth="99.0" layoutX="8.0" layoutY="-1.0" opacity="0.2" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/samii.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="139.0" fitWidth="95.0" layoutX="103.0" layoutY="-1.0" opacity="0.18" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="103.0">
+         <image>
+            <Image url="@image/samii.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="139.0" fitWidth="200.0" layoutX="525.0" layoutY="-1.0" opacity="0.2" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/samii.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="139.0" fitWidth="105.0" layoutX="427.0" layoutY="-1.0" opacity="0.19" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/samii.jpg" />
+         </image>
+      </ImageView>
+   </children>
+   <effect>
+      <Glow level="0.0" />
+   </effect>
+   <cursor>
+      <Cursor fx:constant="SE_RESIZE" />
+   </cursor>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</AnchorPane>

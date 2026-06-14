@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" nodeOrientation="LEFT_TO_RIGHT" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: gray;" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.PhoneBookController">
+    <children>
+        <SplitPane dividerPositions="0.5" layoutX="153.0" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: blacgray;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <items>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="346.0" prefWidth="595.0" style="-fx-background-color: gray;">
+                    <children>
+                        <TableView fx:id="personTable" layoutY="-3.0" prefHeight="397.0" prefWidth="474.0" AnchorPane.bottomAnchor="3.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="-7.0" AnchorPane.topAnchor="-3.0">
+                            <columns>
+                                <TableColumn fx:id="firstNameColumn" prefWidth="75.0" text="First Name" />
+                                <TableColumn fx:id="lastNameColumn" prefWidth="75.0" text="Last Name" />
+                                <TableColumn fx:id="Addressculm" prefWidth="75.0" text="Address" />
+                                <TableColumn fx:id="PhoneNumberculm" prefWidth="75.0" text="PhoneNumber" />
+                            </columns>
+                            <columnResizePolicy>
+                                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                            </columnResizePolicy>
+                        </TableView>
+                    </children>
+                </AnchorPane>
+                <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="363.0" prefWidth="124.0">
+                    <children>
+                  <VBox layoutX="14.0" layoutY="8.0" prefHeight="312.0" prefWidth="99.0" spacing="30.0">
+                     <children>
+                              <Button mnemonicParsing="false" onAction="#NewPerson" prefHeight="51.0" prefWidth="98.0" text="Add" />
+                              <Button mnemonicParsing="false" onAction="#DeletePerson" prefHeight="48.0" prefWidth="100.0" text="Remove" />
+                              <Button fx:id="BTNback" mnemonicParsing="false" onAction="#pressback" prefHeight="54.0" prefWidth="99.0" text="Back" />
+                              <Button mnemonicParsing="false" onAction="#EditPerson" prefHeight="55.0" prefWidth="100.0" text="Edite" />
+                     </children>
+                  </VBox>
+                    </children>
+                </AnchorPane>
+            </items>
+        </SplitPane>
+    </children>
+</AnchorPane>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="515.0" prefWidth="406.0" style="-fx-background-color: black; -fx-border-color: pink; -fx-border-width: 10;" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.BaseConversionController">
+    <children>
+        <Label layoutX="110.0" layoutY="45.0" prefHeight="35.0" prefWidth="185.0" text="Change Base" textFill="WHITE">
+            <font>
+                <Font name="MV Boli" size="26.0" />
+            </font>
+        </Label>
+        <Button layoutX="262.0" layoutY="414.0" mnemonicParsing="false" onAction="#changeHandler" prefHeight="35.0" prefWidth="102.0" text="Change">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font name="Cambria Bold Italic" size="13.0" />
+            </font>
+        </Button>
+        <Button fx:id="backBTN" layoutX="28.0" layoutY="414.0" mnemonicParsing="false" onAction="#back" prefHeight="35.0" prefWidth="102.0" text="Back">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font name="Cambria Bold Italic" size="13.0" />
+            </font>
+        </Button>
+        <Label fx:id="secondNumberLBL" alignment="CENTER" layoutX="28.0" layoutY="332.0" prefHeight="38.0" prefWidth="349.0" style="-fx-background-color: white; -fx-border-width: gray; -fx-border-color: white;">
+            <font>
+                <Font name="Cambria Bold Italic" size="16.0" />
+            </font>
+        </Label>
+      <VBox layoutX="29.0" layoutY="135.0" prefHeight="175.0" prefWidth="112.0">
+         <children>
+              <Label alignment="CENTER" prefHeight="38.0" prefWidth="94.0" text="First Number" textFill="#e4e4e4">
+                  <font>
+                      <Font name="MV Boli" size="14.0" />
+                  </font>
+              </Label>
+              <Label alignment="CENTER" prefHeight="70.0" prefWidth="94.0" text="First Base" textFill="WHITE">
+                  <font>
+                      <Font name="MV Boli" size="14.0" />
+                  </font>
+              </Label>
+              <Label alignment="CENTER" prefHeight="37.0" prefWidth="94.0" text="Second Base" textFill="WHITE">
+                  <font>
+                      <Font name="MV Boli" size="14.0" />
+                  </font>
+              </Label>
+         </children>
+      </VBox>
+      <VBox layoutX="133.0" layoutY="143.0" prefHeight="160.0" prefWidth="259.0" spacing="15.0">
+         <children>
+              <TextField fx:id="firstNumberFLD" layoutX="15.0" layoutY="15.0" prefHeight="15.0" prefWidth="259.0" promptText="Number">
+                  <font>
+                      <Font name="Cambria Bold Italic" size="15.0" />
+                  </font>
+              </TextField>
+              <TextField fx:id="firstBaseFLD" layoutX="30.0" prefHeight="35.0" prefWidth="259.0" promptText="First Base">
+                  <font>
+                      <Font name="Cambria Bold Italic" size="15.0" />
+                  </font>
+              </TextField>
+              <TextField fx:id="secondBaseFLD" prefHeight="35.0" prefWidth="259.0" promptText="Second Base">
+                  <font>
+                      <Font name="Cambria Bold Italic" size="15.0" />
+                  </font>
+              </TextField>
+         </children>
+      </VBox>
+      <AmbientLight lightOn="true">
+         <color>
+            <Color red="0.943415641784668" green="0.15123456716537476" blue="1.0" />
+         </color>
+      </AmbientLight>
+      <HBox prefHeight="100.0" prefWidth="200.0" />
+    </children>
+</AnchorPane>

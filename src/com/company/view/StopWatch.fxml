@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="418.0" prefWidth="359.0" style="-fx-background-color: black; -fx-border-color: #fb29c3; -fx-border-width: 6;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.StopWatchController">
+   <children>
+      <Button fx:id="BTNS" layoutX="25.0" layoutY="170.0" mnemonicParsing="false" onAction="#PREESS" prefHeight="39.0" prefWidth="78.0" text="START" textFill="#9a048d">
+         <font>
+            <Font name="MV Boli" size="16.0" />
+         </font></Button>
+      <Button fx:id="BTNR" layoutX="256.0" layoutY="170.0" mnemonicParsing="false" onAction="#PREESR" prefHeight="39.0" prefWidth="78.0" text="RESET" textFill="#9a048d">
+         <font>
+            <Font name="MV Boli" size="17.0" />
+         </font></Button>
+      <Text fx:id="TXT" fill="WHITE" fontSmoothingType="LCD" layoutX="121.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" text="00:00:000" textAlignment="CENTER" wrappingWidth="113.13671875">
+         <font>
+            <Font name="Lucida Sans Regular" size="19.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnBACK" layoutX="146.0" layoutY="305.0" mnemonicParsing="false" onAction="#PREESBACK" text="BACK">
+         <font>
+            <Font name="MV Boli" size="18.0" />
+         </font></Button>
+      <Label layoutX="121.0" layoutY="21.0" text="stopwatch" textFill="WHITE">
+         <font>
+            <Font name="MV Boli" size="24.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="120.0" fitWidth="148.0" layoutX="120.0" layoutY="130.0" opacity="0.31" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/cccc120.jpg" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

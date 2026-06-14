@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="363.0" prefWidth="401.0" style="-fx-background-color: #C0C0C0;" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.BaseConversionController">
+   <top>
+      <Label text="change base" BorderPane.alignment="CENTER">
+         <font>
+            <Font name="MV Boli" size="31.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop color="#d138bb" />
+                  <Stop color="#362929" offset="1.0" />
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+   </top>
+   <bottom>
+      <HBox alignment="CENTER" prefHeight="90.0" prefWidth="401.0" spacing="190.0" style="-fx-background-color: gray;" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="backBTN" mnemonicParsing="false" onAction="#back" prefHeight="32.0" prefWidth="103.0" text="back">
+               <font>
+                  <Font name="MV Boli" size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#changeHandler" prefHeight="44.0" prefWidth="98.0" text="change">
+               <font>
+                  <Font name="MV Boli" size="18.0" />
+               </font>
+            </Button>
+         </children>
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+         <padding>
+            <Insets top="20.0" />
+         </padding>
+      </HBox>
+   </bottom>
+   <center>
+      <VBox prefHeight="333.0" prefWidth="493.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox prefHeight="163.0" prefWidth="493.0">
+               <children>
+                  <HBox alignment="CENTER" prefHeight="40.0" prefWidth="493.0" spacing="30.0">
+                     <children>
+                        <Label prefHeight="32.0" prefWidth="124.0" text="first number">
+                           <font>
+                              <Font name="MV Boli" size="18.0" />
+                           </font>
+                           <textFill>
+                              <LinearGradient endX="1.0" endY="1.0">
+                                 <stops>
+                                    <Stop color="#d138bb" />
+                                    <Stop color="#362929" offset="1.0" />
+                                 </stops>
+                              </LinearGradient>
+                           </textFill>
+                        </Label>
+                        <TextField fx:id="firstNumberFLD" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="40.0" prefWidth="493.0" spacing="30.0">
+                     <children>
+                        <Label prefHeight="32.0" prefWidth="124.0" text="First Base">
+                           <font>
+                              <Font name="MV Boli" size="18.0" />
+                           </font>
+                           <textFill>
+                              <LinearGradient endX="1.0" endY="1.0">
+                                 <stops>
+                                    <Stop color="#d138bb" />
+                                    <Stop color="#362929" offset="1.0" />
+                                 </stops>
+                              </LinearGradient>
+                           </textFill>
+                        </Label>
+                        <TextField fx:id="firstBaseFLD" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" prefHeight="40.0" prefWidth="493.0" spacing="30.0">
+                     <children>
+                        <Label prefHeight="32.0" prefWidth="124.0" text="Second Base">
+                           <font>
+                              <Font name="MV Boli" size="18.0" />
+                           </font>
+                           <textFill>
+                              <LinearGradient endX="1.0" endY="1.0">
+                                 <stops>
+                                    <Stop color="#d138bb" />
+                                    <Stop color="#362929" offset="1.0" />
+                                 </stops>
+                              </LinearGradient>
+                           </textFill>
+                        </Label>
+                        <TextField fx:id="secondBaseFLD" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <HBox alignment="CENTER" prefHeight="40.0" prefWidth="493.0" spacing="30.0">
+               <children>
+                  <Label prefHeight="32.0" prefWidth="124.0" text="answer">
+                     <font>
+                        <Font name="MV Boli" size="18.0" />
+                     </font>
+                     <textFill>
+                        <LinearGradient endX="1.0" endY="1.0">
+                           <stops>
+                              <Stop color="#d138bb" />
+                              <Stop color="#362929" offset="1.0" />
+                           </stops>
+                        </LinearGradient>
+                     </textFill>
+                  </Label>
+                  <Label fx:id="secondNumberLBL" prefHeight="32.0" prefWidth="142.0" style="-fx-background-color: white;">
+                     <font>
+                        <Font name="MV Boli" size="18.0" />
+                     </font>
+                     <textFill>
+                        <LinearGradient endX="1.0" endY="1.0">
+                           <stops>
+                              <Stop color="#d138bb" />
+                              <Stop color="#362929" offset="1.0" />
+                           </stops>
+                        </LinearGradient>
+                     </textFill>
+                  </Label>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

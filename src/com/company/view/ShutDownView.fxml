@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<?import java.lang.String?>
+
+<GridPane alignment="center" hgap="10" prefWidth="556.0" vgap="10" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.company.controller.ShutDownController">
+    <columnConstraints>
+        <ColumnConstraints />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints />
+        <RowConstraints />
+    </rowConstraints>
+    <children>
+        <AnchorPane id="wholeWindow" prefHeight="508.0" prefWidth="556.0" styleClass="window" stylesheets="">
+            <children>
+                <BorderPane prefHeight="508.0" prefWidth="556.0">
+                    <top>
+                        <Pane prefHeight="41.0" prefWidth="560.0" BorderPane.alignment="CENTER">
+                            <children>
+                                <HBox alignment="TOP_RIGHT" layoutX="5.0" layoutY="10.0" prefHeight="6.0" prefWidth="550.0">
+                                    <children>
+                                        <AnchorPane prefHeight="23.0" prefWidth="525.0" style="-fx-background-color: red;">
+                                            <children>
+                                                <Label alignment="BOTTOM_CENTER" layoutX="156.0" layoutY="5.0" prefHeight="17.0" prefWidth="238.0" text="Shutdown " textAlignment="CENTER">
+                                                    <font>
+                                                        <Font name="System Bold Italic" size="15.0" />
+                                                    </font></Label>
+                                            </children>
+                                        </AnchorPane>
+                                        <Button fx:id="btnback" mnemonicParsing="false" onAction="#back" prefHeight="23.0" prefWidth="89.0" style="-fx-background-color: black;" text="back" textFill="#ee0000">
+                                            <font>
+                                                <Font name="Arial Bold" size="12.0" />
+                                            </font>
+                                            <styleClass>
+                                                <String fx:value="windowButtons" />
+                                                <String fx:value="closeButton" />
+                                            </styleClass>
+                                            <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                            </cursor>
+                                        </Button>
+                                    </children>
+                                    <padding>
+                                        <Insets right="3.0" />
+                                    </padding>
+                                </HBox>
+                            </children>
+                        </Pane>
+                    </top>
+               <center>
+                        <Pane prefHeight="442.0" prefWidth="559.0" style="-fx-background-color: black;" styleClass="centerPane" BorderPane.alignment="CENTER">
+                            <children>
+                                <Slider fx:id="timeSlider" blockIncrement="1.0" layoutX="25.0" layoutY="215.0" majorTickUnit="1.0" max="24.0" min="1.0" minorTickCount="0" onMouseClicked="#sliderValueSetter" prefHeight="37.0" prefWidth="517.0" showTickLabels="true" showTickMarks="true" snapToTicks="true" style="-fx-background-color: gray;">
+                                    <cursor>
+                                        <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                </Slider>
+                                <Button fx:id="runButton" layoutX="402.0" layoutY="344.0" mnemonicParsing="false" onAction="#setOperation" prefHeight="39.0" prefWidth="112.0" styleClass="runButton" text="START">
+                                    <font>
+                                        <Font name="System Bold" size="17.0" />
+                                    </font>
+                                </Button>
+                                <Button fx:id="closeButton" layoutX="54.0" layoutY="344.0" mnemonicParsing="false" onAction="#cancelShutdown" prefHeight="39.0" prefWidth="94.0" styleClass="cancelButton" text="CLOSE">
+                                    <font>
+                                        <Font name="System Bold" size="17.0" />
+                                    </font>
+                                </Button>
+                                <Label fx:id="remainingTimeLabel" alignment="CENTER" layoutX="-2.0" layoutY="94.0" prefHeight="45.0" prefWidth="560.0" text="00:00:00" textFill="#ee1a1a">
+                                    <font>
+                                        <Font name="Century Gothic" size="35.0" />
+                                    </font></Label>
+
+                            </children>
+                        </Pane>
+               </center>
+                </BorderPane>
+            </children>
+        </AnchorPane>
+        <Label text="Current time:" GridPane.rowIndex="1" />
+        <Pane prefHeight="25.0" prefWidth="560.0" styleClass="footer" GridPane.rowIndex="1">
+            <children>
+                <Label fx:id="currentTimeLabel" layoutX="487.0" layoutY="4.0" text="00:00:00" />
+            </children>
+        </Pane>
+    </children>
+</GridPane>
